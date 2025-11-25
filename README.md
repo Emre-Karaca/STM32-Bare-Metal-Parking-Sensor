@@ -2,7 +2,6 @@
 
 **Author:** Emre Karaca  
 **Course:** Industrial Control (Gazi University)  
-**Instructor:** Assoc. Prof. Korhan Kayisli  
 **Semester:** Fall 2025-2026
 
 ## 📖 Overview
